@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <header>
+        <nav class="relative bg-gray-500">
+            <div class="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
+                <div class="relative flex h-16 items-center justify-between">
+                <div class="absolute inset-y-0 left-0 flex items-center sm:hidden">
+                    <!-- Mobile menu button-->
+                    <button type="button" command="--toggle" commandfor="mobile-menu" class="relative inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-white/5 hover:text-white focus:outline-2 focus:-outline-offset-1 focus:outline-indigo-500">
+                    <span class="absolute -inset-0.5"></span>
+                    <span class="sr-only">Open main menu</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6 in-aria-expanded:hidden">
+                        <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6 not-in-aria-expanded:hidden">
+                        <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    </button>
+                </div>
+                <div class="flex flex-1 items-center justify-center sm:items-stretch sm:justify-start">
+                    <div class="flex shrink-0 items-center">
+                    <img src="https://d3eqn3hw2x95rk.cloudfront.net/seo/og_images/logo_qZlpEoR.png" alt="Your Company" class="h-8 w-auto" />
+                    </div>
+                    <div class="flex shrink-0 items-center text-Fuchsia-900">
+                        <p class="px-3 py-2 text-2xl text-fuchsia-500">Luminar Technolab</p>
+                    </div>
+                    <div class="hidden sm:ml-6 sm:block">
+                    <div class="flex space-x-4">
+                        
+                        <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
+                        <a href="#" aria-current="page" class="rounded-md bg-gray-900 px-3 py-2 text-sm font-medium text-white">Home</a>
+                        <a href="#" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Course</a>
+                        <a href="#" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Blogs</a>
+                        <a href="#" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">About Us</a>
+                        <a href="#" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Contact</a>
+                        <a href="#" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Hire from us</a>
+                    </div>
+                    </div>
+                </div>
+                <div class="absolute inset-y-0 right-0 flex items-center pr-2 sm:static sm:inset-auto sm:ml-6 sm:pr-0">
+                    <button type="button" class="relative rounded-full p-1 text-gray-400 focus:outline-2 focus:outline-offset-2 focus:outline-indigo-500">
+                    <span class="absolute -inset-1.5"></span>
+                    <span class="sr-only">View notifications</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6">
+                        <path d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    </button>
+
+                </div>
+                </div>
+            </div>
+
+            <el-disclosure id="mobile-menu" hidden class="block sm:hidden">
+                <div class="space-y-1 px-2 pt-2 pb-3">
+                <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
+                <a href="#" aria-current="page" class="block rounded-md bg-gray-900 px-3 py-2 text-base font-medium text-white">Home</a>
+                <a href="#" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Team</a>
+                <a href="#" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Projects</a>
+                <a href="#" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Calendar</a>
+                </div>
+            </el-disclosure>
+        </nav>
+    </header>
+    <section class="mx-30">
+        <p class="bg-blue-50 w-75 ps-3 p-1 mt-20">🏆 Leaders in Education Since 6 Years</p>
+        <div id="main" class="flex items-center mt-10 gap-10">
+            <div id="mainContent1" class="mt-10">
+                <h1 class="text-3xl w-80">Kerala's No.1 <br> Software Training <br>Institute</h1>
+            </div>
+            <div id="mainImage">
+                <img class="w-1900" src="https://linktr.ee/og/image/luminartechnolab.jpg" alt="">
+            </div>
+            <div id="mainContent2̉">
+                <p class="w-80 text-justify">Best software training institute in Kochi, Thrissur, Trivandrum & Calicut. Job-ready tech skills for your career As the best software training institute in Kochi, we're committed to your career success through industry-relevant curriculum and hands-on training.</p>
+            </div>
+        </div>
+        <div class="flex justify-center">
+            <a href="#courses"><button class="text-3xl m-10 p-6 w-100 bg-fuchsia-800 text-white rounded-full hover:bg-fuchsia-600">Explore Course</button></a>
+        </div>
+    </section>
+    <section id="courses" class="bg-gray-300 h-vh">
+        <div class="mx-30 grid grid-cols-3 pb-20">
+            <div id="card" class="w-78 h-100 mt-10 hover:motion-safe:animate-pulse">
+                <div id="cardImage" class="h-50">
+                    <img class="h-full rounded-t-xl" src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/ds_cjuFo7i.jpeg" alt="">
+                </div>
+                <div id="cardContent" class="p-5 text-center bg-white rounded-b-xl">
+                    <p>10 Modules - 7 Months</p>
+                    <h3 class="mt-2.5 font-extrabold">PYTHON DATA SCIENCE - ML - <br> AI - & Power BI</h3>
+                    <p>⭐️⭐️⭐️⭐️⭐️</p>
+                    <p class="mt-2">🏆 100% Placement assistance 🏆</p>
+                    <p class="mt-2 font-semibold">see more..</p>
+                </div>
+            </div>
+            <div id="card" class="w-78 h-100 mt-10 hover:motion-safe:animate-pulse">
+                <div id="cardImage" class="h-50">
+                    <img class="h-full rounded-t-xl" src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/ds_cjuFo7i.jpeg" alt="">
+                </div>
+                <div id="cardContent" class="p-5 text-center bg-white rounded-b-xl">
+                    <p>10 Modules - 7 Months</p>
+                    <h3 class="mt-2.5 font-extrabold">PYTHON DATA SCIENCE - ML - <br> AI - & Power BI</h3>
+                    <p>⭐️⭐️⭐️⭐️⭐️</p>
+                    <p class="mt-2">🏆 100% Placement assistance 🏆</p>
+                    <p class="mt-2 font-semibold">see more..</p>
+                </div>
+            </div><div id="card" class="w-78 h-100 mt-10 hover:motion-safe:animate-pulse">
+                <div id="cardImage" class="h-50">
+                    <img class="h-full rounded-t-xl" src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/ds_cjuFo7i.jpeg" alt="">
+                </div>
+                <div id="cardContent" class="p-5 text-center bg-white rounded-b-xl">
+                    <p>10 Modules - 7 Months</p>
+                    <h3 class="mt-2.5 font-extrabold">PYTHON DATA SCIENCE - ML - <br> AI - & Power BI</h3>
+                    <p>⭐️⭐️⭐️⭐️⭐️</p>
+                    <p class="mt-2">🏆 100% Placement assistance 🏆</p>
+                    <p class="mt-2 font-semibold">see more..</p>
+                </div>
+            </div><div id="card" class="w-78 h-100 mt-10 hover:motion-safe:animate-pulse">
+                <div id="cardImage" class="h-50">
+                    <img class="h-full rounded-t-xl" src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/ds_cjuFo7i.jpeg" alt="">
+                </div>
+                <div id="cardContent" class="p-5 text-center bg-white rounded-b-xl">
+                    <p>10 Modules - 7 Months</p>
+                    <h3 class="mt-2.5 font-extrabold">PYTHON DATA SCIENCE - ML - <br> AI - & Power BI</h3>
+                    <p>⭐️⭐️⭐️⭐️⭐️</p>
+                    <p class="mt-2">🏆 100% Placement assistance 🏆</p>
+                    <p class="mt-2 font-semibold">see more..</p>
+                </div>
+            </div><div id="card" class="w-78 h-100 mt-10 hover:motion-safe:animate-pulse">
+                <div id="cardImage" class="h-50">
+                    <img class="h-full rounded-t-xl" src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/ds_cjuFo7i.jpeg" alt="">
+                </div>
+                <div id="cardContent" class="p-5 text-center bg-white rounded-b-xl">
+                    <p>10 Modules - 7 Months</p>
+                    <h3 class="mt-2.5 font-extrabold">PYTHON DATA SCIENCE - ML - <br> AI - & Power BI</h3>
+                    <p>⭐️⭐️⭐️⭐️⭐️</p>
+                    <p class="mt-2">🏆 100% Placement assistance 🏆</p>
+                    <p class="mt-2 font-semibold">see more..</p>
+                </div>
+            </div><div id="card" class="w-78 h-100 mt-10 hover:motion-safe:animate-pulse">
+                <div id="cardImage" class="h-50">
+                    <img class="h-full rounded-t-xl" src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/ds_cjuFo7i.jpeg" alt="">
+                </div>
+                <div id="cardContent" class="p-5 text-center bg-white rounded-b-xl">
+                    <p>10 Modules - 7 Months</p>
+                    <h3 class="mt-2.5 font-extrabold">PYTHON DATA SCIENCE - ML - <br> AI - & Power BI</h3>
+                    <p>⭐️⭐️⭐️⭐️⭐️</p>
+                    <p class="mt-2">🏆 100% Placement assistance 🏆</p>
+                    <p class="mt-2 font-semibold">see more..</p>
+                </div>
+            </div>
+        </div>
+        <footer class="bg-gray-900 text-gray-300">
+  <div class="max-w-7xl mx-auto px-6 py-12">
+    
+    <!-- Top Footer -->
+    <div class="grid md:grid-cols-4 gap-8">
+      
+      <!-- Company Info -->
+      <div>
+        <h2 class="text-2xl font-bold text-white">Luminar Technolab</h2>
+        <p class="mt-4 text-sm leading-6">
+          Luminar Technolab is a leading software training institute providing 
+          industry-oriented courses in software development, data science, and more.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h3 class="text-lg font-semibold text-white">Quick Links</h3>
+        <ul class="mt-4 space-y-2 text-sm">
+          <li><a href="#" class="hover:text-white transition">Home</a></li>
+          <li><a href="#" class="hover:text-white transition">About Us</a></li>
+          <li><a href="#" class="hover:text-white transition">Courses</a></li>
+          <li><a href="#" class="hover:text-white transition">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Courses -->
+      <div>
+        <h3 class="text-lg font-semibold text-white">Popular Courses</h3>
+        <ul class="mt-4 space-y-2 text-sm">
+          <li><a href="#" class="hover:text-white transition">Python Full Stack</a></li>
+          <li><a href="#" class="hover:text-white transition">Data Science</a></li>
+          <li><a href="#" class="hover:text-white transition">MERN Stack</a></li>
+          <li><a href="#" class="hover:text-white transition">Java Spring Boot</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h3 class="text-lg font-semibold text-white">Contact Us</h3>
+        <ul class="mt-4 space-y-2 text-sm">
+          <li>Email: info@luminartechnolab.com</li>
+          <li>Phone: +91 98765 43210</li>
+          <li>Kochi, Kerala, India</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Bottom Footer -->
+    <div class="border-t border-gray-700 mt-10 pt-6 text-center text-sm">
+      <p>&copy; 2026 Luminar Technolab. All Rights Reserved.</p>
+    </div>
+
+  </div>
+</footer>
+
+        
+    </section>
+</body>
+</html>
